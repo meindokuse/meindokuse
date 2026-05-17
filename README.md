@@ -15,7 +15,7 @@ I am a **Backend Engineer** specializing in the Go ecosystem, high-load system a
 ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
 ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
 
-* **Languages:** Go (Golang), CGO, SQL
+* **Languages:** Go (Golang), Python, SQL, C++
 * **Architecture & Patterns:** Microservices, Distributed Systems, High-Load, Event-Driven Architecture, CQRS, Backend-for-Frontend (BFF), System Design
 * **Databases & Caching:** PostgreSQL, Redis Cluster, MongoDB, ClickHouse, Cassandra
 * **Messaging & Streaming:** Apache Kafka, RabbitMQ
